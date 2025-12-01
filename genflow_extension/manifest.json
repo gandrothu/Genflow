@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "DOM Capture Extension",
+  "version": "1.0",
+  "description": "Capture DOM and URL on button click",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Capture DOM"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}

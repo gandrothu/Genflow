@@ -1,0 +1,545 @@
+{
+  "tag": "body",
+  "attributes": {
+    "class": "light"
+  },
+  "children": [
+    {
+      "tag": "div",
+      "attributes": {
+        "id": "root"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "attributes": {
+            "class": "rnc__base "
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "rnc__notification-container--top-full"
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "rnc__notification-container--bottom-full"
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "rnc__notification-container--top-left"
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "rnc__notification-container--top-right"
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "rnc__notification-container--bottom-left"
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "rnc__notification-container--bottom-right"
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "rnc__notification-container--top-center"
+              },
+              "children": []
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "rnc__notification-container--center"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "class": "rnc__util--flex-center"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "rnc__notification-container--bottom-center"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {
+            "class": "MuiBox-root css-1mdtqnj"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {
+                "class": "login-page"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "class": "login-header"
+                  },
+                  "children": [
+                    {
+                      "tag": "svg",
+                      "attributes": {
+                        "id": "Layer_1"
+                      },
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "class": "login-wrapper MuiBox-root css-1sdmmn8"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "login-svg-bg-blur"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "attributes": {
+                            "id": "Layer_2_1",
+                            "data-name": "Layer 2_1"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "login-svg-bg-gray"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "attributes": {
+                            "id": "Layer_2_2",
+                            "data-name": "Layer 2_2"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "login-svg-bg"
+                      },
+                      "children": [
+                        {
+                          "tag": "svg",
+                          "attributes": {
+                            "id": "Layer_2_3",
+                            "data-name": "Layer 2_3"
+                          },
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "attributes": {
+                        "class": "MuiContainer-root MuiContainer-maxWidthLg css-2jualf"
+                      },
+                      "children": [
+                        {
+                          "tag": "div",
+                          "attributes": {
+                            "class": "MuiGrid-root MuiGrid-container MuiGrid-spacing-xs-5 login-form-grid css-1nofj1x"
+                          },
+                          "children": [
+                            {
+                              "tag": "div",
+                              "attributes": {
+                                "class": "MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-sm-12 MuiGrid-grid-md-5 MuiGrid-grid-lg-4 MuiGrid-grid-xl-4 css-1kejxkt"
+                              },
+                              "children": [
+                                {
+                                  "tag": "form",
+                                  "attributes": {
+                                    "class": "MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 form-container css-u8fca7"
+                                  },
+                                  "children": [
+                                    {
+                                      "tag": "div",
+                                      "attributes": {
+                                        "class": "form-header MuiBox-root css-eqs2us"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "div",
+                                          "attributes": {
+                                            "class": "form-title MuiBox-root css-1pf2fpc"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Login"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "a",
+                                          "attributes": {},
+                                          "children": [
+                                            {
+                                              "tag": "span",
+                                              "attributes": {
+                                                "class": "mdi-icon"
+                                              },
+                                              "children": [
+                                                {
+                                                  "text": "\u012b"
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "attributes": {
+                                        "class": "MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root form-control css-feqhe6"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "label",
+                                          "attributes": {
+                                            "class": "MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-standard MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-standard css-193chdm",
+                                            "data-shrink": "true",
+                                            "id": "username-label"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Username *"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "attributes": {
+                                            "class": "MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-xfskhe"
+                                          },
+                                          "children": [
+                                            {
+                                              "tag": "input",
+                                              "attributes": {
+                                                "aria-invalid": "false",
+                                                "id": "username",
+                                                "class": "MuiInputBase-input MuiInput-input css-1emoor0"
+                                              },
+                                              "children": []
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "attributes": {
+                                        "class": "MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root form-control css-feqhe6"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "label",
+                                          "attributes": {
+                                            "class": "MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-standard MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-standard css-193chdm",
+                                            "data-shrink": "true",
+                                            "id": "password-label"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Password *"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "div",
+                                          "attributes": {
+                                            "class": "MuiInputBase-root MuiInput-root MuiInput-underline MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedEnd css-xfskhe"
+                                          },
+                                          "children": [
+                                            {
+                                              "tag": "input",
+                                              "attributes": {
+                                                "aria-invalid": "false",
+                                                "id": "password",
+                                                "class": "MuiInputBase-input MuiInput-input MuiInputBase-inputAdornedEnd css-1emoor0"
+                                              },
+                                              "children": []
+                                            },
+                                            {
+                                              "tag": "div",
+                                              "attributes": {
+                                                "class": "MuiInputAdornment-root MuiInputAdornment-positionEnd MuiInputAdornment-standard MuiInputAdornment-sizeMedium css-1nvf7g0"
+                                              },
+                                              "children": [
+                                                {
+                                                  "tag": "button",
+                                                  "attributes": {
+                                                    "class": "MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium css-1yxmbwk",
+                                                    "aria-label": "toggle password visibility"
+                                                  },
+                                                  "children": [
+                                                    {
+                                                      "tag": "svg",
+                                                      "attributes": {
+                                                        "class": "MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-vubbuv",
+                                                        "aria-hidden": "true",
+                                                        "data-testid": "VisibilityIcon"
+                                                      },
+                                                      "children": []
+                                                    },
+                                                    {
+                                                      "tag": "span",
+                                                      "attributes": {
+                                                        "class": "MuiTouchRipple-root css-w0pj6f"
+                                                      },
+                                                      "children": []
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "button",
+                                      "attributes": {
+                                        "class": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeLarge MuiButton-containedSizeLarge MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeLarge MuiButton-containedSizeLarge MuiButton-colorPrimary MuiButton-fullWidth signin-button css-14ulqcu",
+                                        "id": "signin"
+                                      },
+                                      "children": [
+                                        {
+                                          "text": "Sign In"
+                                        },
+                                        {
+                                          "tag": "span",
+                                          "attributes": {
+                                            "class": "MuiTouchRipple-root css-w0pj6f"
+                                          },
+                                          "children": []
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "attributes": {
+                                        "class": "languages MuiBox-root css-eqs2us"
+                                      },
+                                      "children": [
+                                        {
+                                          "tag": "a",
+                                          "attributes": {
+                                            "class": "selected",
+                                            "id": "English"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "English"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "a",
+                                          "attributes": {
+                                            "class": "",
+                                            "id": "Deutsch"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Deutsch"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "a",
+                                          "attributes": {
+                                            "class": "",
+                                            "id": "\u7b80\u4f53\u4e2d\u6587"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "\u7b80\u4f53\u4e2d\u6587"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "a",
+                                          "attributes": {
+                                            "class": "",
+                                            "id": "\u7e41\u4f53\u4e2d\u6587"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "\u7e41\u4f53\u4e2d\u6587"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "a",
+                                          "attributes": {
+                                            "class": "",
+                                            "id": "\u65e5\u672c\u8a9e"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "\u65e5\u672c\u8a9e"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "a",
+                                          "attributes": {
+                                            "class": "",
+                                            "id": "Espa\u00f1ol"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "Espa\u00f1ol"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "a",
+                                          "attributes": {
+                                            "class": "",
+                                            "id": "French"
+                                          },
+                                          "children": [
+                                            {
+                                              "text": "French"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "attributes": {
+                                "class": "MuiGrid-root MuiGrid-item MuiGrid-grid-xs-12 MuiGrid-grid-sm-12 MuiGrid-grid-md-7 MuiGrid-grid-lg-8 MuiGrid-grid-xl-8 login-image css-13iz0gj"
+                              },
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "attributes": {},
+                                  "children": [
+                                    {
+                                      "tag": "svg",
+                                      "attributes": {},
+                                      "children": [
+                                        {
+                                          "tag": "defs",
+                                          "attributes": {},
+                                          "children": [
+                                            {
+                                              "tag": "clippath",
+                                              "attributes": {
+                                                "id": "__lottie_element_2"
+                                              },
+                                              "children": []
+                                            },
+                                            {
+                                              "tag": "radialgradient",
+                                              "attributes": {
+                                                "id": "__lottie_element_15"
+                                              },
+                                              "children": []
+                                            },
+                                            {
+                                              "tag": "lineargradient",
+                                              "attributes": {
+                                                "id": "__lottie_element_21"
+                                              },
+                                              "children": []
+                                            },
+                                            {
+                                              "tag": "lineargradient",
+                                              "attributes": {
+                                                "id": "__lottie_element_27"
+                                              },
+                                              "children": []
+                                            },
+                                            {
+                                              "tag": "lineargradient",
+                                              "attributes": {
+                                                "id": "__lottie_element_28"
+                                              },
+                                              "children": []
+                                            },
+                                            {
+                                              "tag": "mask",
+                                              "attributes": {
+                                                "id": "__lottie_element_16_1"
+                                              },
+                                              "children": []
+                                            },
+                                            {
+                                              "tag": "radialgradient",
+                                              "attributes": {
+                                                "id": "__lottie_element_32"
+                                              },
+                                              "children": []
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
